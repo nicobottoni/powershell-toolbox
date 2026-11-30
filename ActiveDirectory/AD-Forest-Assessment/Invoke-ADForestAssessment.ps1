@@ -574,7 +574,7 @@ $reportPath = New-AssessmentHtmlReport `
     -Findings $findings
 
 Write-AssessmentLog `
-    -Message "HTML assessment report created: AD-Forest-Assessment.html." `
+    -Message "HTML assessment report created: $reportPath" `
     -LogPath $logPath
 
 
