@@ -1,0 +1,19 @@
+# Migration runtime data (may contain sensitive file paths and identities)
+Data/
+Projects/
+Logs/
+
+# Robocopy logs and temporary files
+*.log
+*.tmp
+*.bak
+*.bak.*
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# PowerShell transient artifacts
+*.ps1xml.bak
